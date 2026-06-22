@@ -1,4 +1,4 @@
-import { DEFAULT_LOCALE, type Locale } from './locales';
+import { DEFAULT_LOCALE, LOCALES, type Locale } from './locales';
 import en from './en.json';
 import zh from './zh.json';
 import ja from './ja.json';
@@ -21,4 +21,8 @@ function lookup(dict: Record<string, unknown>, key: string): string | undefined 
 export function useTranslations(locale: Locale) {
   return (key: string): string =>
     lookup(DICTS[locale] ?? {}, key) ?? lookup(DICTS[DEFAULT_LOCALE], key) ?? key;
+}
+
+export function getStaticLocalePaths() {
+  return LOCALES.map((locale) => ({ params: { locale }, props: { locale } }));
 }

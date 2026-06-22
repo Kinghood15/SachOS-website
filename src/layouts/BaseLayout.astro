@@ -1,0 +1,19 @@
+---
+import '../styles/global.css';
+import type { Locale } from '../i18n/locales';
+interface Props { locale: Locale; title: string; description?: string; }
+const { locale, title, description = '' } = Astro.props;
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/bb5de19d87c09a95216dc6ccd96e37c6?family=Nimbus+Sans+TW01" />
+  </head>
+  <body class="font-sans antialiased">
+    <slot />
+  </body>
+</html>
