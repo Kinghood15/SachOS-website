@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📧 Private Feedback via Email
+    url: mailto:annguyen8278163@gmail.com
+    about: Send private feedback directly via email if you prefer not to use GitHub
+  - name: 📖 Documentation & FAQ
+    url: https://github.com/Kinghood15/SachOS-website
+    about: Read the documentation and frequently asked questions
+  - name: 💬 General Question
+    url: https://github.com/Kinghood15/SachOS-website/issues/new?labels=question
+    about: Ask a general question about SachOS

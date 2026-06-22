@@ -1,0 +1,76 @@
+name: ⚡ Performance Issue
+description: Report slow performance or high resource usage
+title: "[PERFORMANCE] "
+labels: ["performance"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Thanks for reporting a performance issue! ⚡
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What performance issue are you experiencing?
+      placeholder: "SachOS is using too much CPU/RAM when..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      description: What kind of performance issue?
+      options:
+        - High CPU usage
+        - High memory usage
+        - Slow UI / Lag
+        - Long startup time
+        - Battery drain
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: when
+    attributes:
+      label: When Does This Happen?
+      description: Under what conditions?
+      placeholder: |
+        - When scanning large drives
+        - When the app is idle
+        - After running for X hours
+    validations:
+      required: false
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Observed Metrics
+      description: What did Activity Monitor show?
+      placeholder: |
+        - CPU: 45%
+        - Memory: 2.5 GB
+        - Energy Impact: High
+    validations:
+      required: false
+
+  - type: textarea
+    id: system-info
+    attributes:
+      label: System Information
+      description: Auto-filled by the app
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: contact
+    attributes:
+      label: Contact Email (Optional)
+      placeholder: your.email@example.com
+    validations:
+      required: false

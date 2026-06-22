@@ -1,0 +1,87 @@
+name: 🐛 Bug Report
+description: Report a bug in SachOS (Cleaner My Mac)
+title: "[BUG] "
+labels: ["bug"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Thanks for reporting a bug! 🐛
+        System information will be auto-filled by the app if submitting from SachOS.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? Please be as detailed as possible.
+      placeholder: "Describe the bug you encountered..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this issue?
+      placeholder: |
+        1. Open SachOS
+        2. Navigate to '...'
+        3. Click on '...'
+        4. See error
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+      placeholder: "I expected..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: system-info
+    attributes:
+      label: System Information
+      description: Auto-filled by the app (do not edit unless submitting manually)
+      placeholder: |
+        | Field | Value |
+        |-------|-------|
+        | App Version | 1.0.0 (Build 2026062200) |
+        | macOS Version | macOS 15.0 |
+        | Hardware Model | MacBookPro18,3 |
+        | CPU | Apple M2 Max |
+        | RAM | 32 GB |
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: contact
+    attributes:
+      label: Contact Email (Optional)
+      description: Provide your email if you'd like us to follow up
+      placeholder: your.email@example.com
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: logs
+    attributes:
+      label: Additional Information
+      description: Check any that apply
+      options:
+        - label: I can provide system logs if needed
+        - label: This is blocking my workflow
+        - label: I've checked existing issues and this is new
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Screenshots / Additional Context
+      description: Add screenshots, error messages, or any other context
+    validations:
+      required: false
