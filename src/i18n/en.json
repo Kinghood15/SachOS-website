@@ -1,0 +1,63 @@
+{
+  "nav": { "features": "Features", "pricing": "Pricing", "download": "Download" },
+  "hero": {
+    "line1": "See everything.",
+    "line2": "Clean anything.",
+    "trial": "Free 7-day trial — no account needed",
+    "desc1": "Real-time CPU, memory, GPU & thermal insight — plus a one-click cleaner.",
+    "desc2": "Native, private, zero telemetry.",
+    "ctaPrimary": "Download Trial",
+    "ctaSecondary": "See Features"
+  },
+  "home": {
+    "diffTitle": "Why SachOS",
+    "diffNative": "Native Swift 6",
+    "diffNativeBody": "Built with SwiftUI for macOS 15. Fast, light, and right at home on your Mac.",
+    "diffPrivate": "Private by default",
+    "diffPrivateBody": "No account required for monitoring. Your data never leaves your Mac.",
+    "diffTelemetry": "Zero telemetry",
+    "diffTelemetryBody": "Analytics are opt-in and off by default. We don't watch you.",
+    "showcaseTitle": "22 screens of real-time insight",
+    "finalCtaTitle": "Take control of your Mac.",
+    "finalCtaBody": "Download the free trial today.",
+    "finalCta": "Download Trial"
+  },
+  "features": {
+    "title": "Everything your Mac is doing — and how to fix it",
+    "monitoring": "Monitoring",
+    "storage": "Storage & App Management",
+    "hardware": "Hardware Deep Dive"
+  },
+  "pricing": {
+    "title": "Simple pricing",
+    "subtitle": "Try free for 7 days. Buy once when you're ready.",
+    "perpetual": "one-time",
+    "cta": "Buy SachOS",
+    "trialCta": "Start free trial",
+    "faqTitle": "Questions",
+    "faqQ1": "Do I need an account?",
+    "faqA1": "No. Monitoring works with no account. A license key unlocks the paid version.",
+    "faqQ2": "Is there a refund?",
+    "faqA2": "Yes — if SachOS isn't for you within 14 days, contact us for a refund."
+  },
+  "download": {
+    "title": "Download SachOS",
+    "subtitle": "For macOS 15 (Sequoia) or later. Apple Silicon & Intel.",
+    "button": "Download .dmg",
+    "reqTitle": "Requirements",
+    "req1": "macOS 15 (Sequoia) or later",
+    "req2": "Apple Silicon or Intel Mac",
+    "req3": "~60 MB free disk space",
+    "stepsTitle": "After downloading",
+    "step1": "Open the .dmg and drag SachOS to Applications.",
+    "step2": "Launch SachOS. Grant Full Disk Access when prompted to enable file scanning.",
+    "step3": "That's it — monitoring starts immediately."
+  },
+  "privacy": {
+    "title": "Your Mac stays yours",
+    "body1": "SachOS monitors your hardware locally. No cloud, no account, no tracking.",
+    "body2": "All analytics categories are opt-in and off unless you explicitly enable them.",
+    "body3": "File access uses Full Disk Access, granted once. SachOS never silently re-prompts."
+  },
+  "footer": { "rights": "All rights reserved.", "tagline": "Real-time macOS system monitor & optimizer." }
+}
