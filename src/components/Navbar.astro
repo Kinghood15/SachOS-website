@@ -1,0 +1,57 @@
+---
+import Logo from './Logo.astro';
+import LocaleSwitcher from './LocaleSwitcher.astro';
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/locales';
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const base = `/${locale}`;
+---
+<nav class="animate-fade-down relative z-20">
+  <div class="flex items-center justify-between px-5 sm:px-8 lg:px-10 py-4 sm:py-5">
+    <a href={`${base}/`} class="text-gray-900" aria-label="SachOS home">
+      <Logo class="w-5 h-5 sm:w-6 sm:h-6" />
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 text-[13px] text-gray-700">
+      <a href={`${base}/features`} class="inline-flex items-center gap-1 hover:text-gray-900">
+        {t('nav.features')}
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+      <a href={`${base}/pricing`} class="hover:text-gray-900">{t('nav.pricing')}</a>
+      <a href={`${base}/download`} class="hover:text-gray-900">{t('nav.download')}</a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <div class="hidden md:block"><LocaleSwitcher locale={locale} /></div>
+      <a href={`${base}/download`} class="bg-gray-900 text-white text-[13px] font-medium px-4 sm:px-5 py-2 rounded-full hover:bg-gray-800">
+        {t('nav.download')}
+      </a>
+      <button id="navToggle" class="md:hidden w-9 h-9 rounded-full text-gray-900 hover:bg-gray-900/10 inline-flex items-center justify-center" aria-label="Menu" aria-expanded="false">
+        <svg id="iconMenu" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="iconClose" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="hidden absolute left-4 right-4 top-full rounded-2xl bg-white/80 backdrop-blur-xl ring-1 ring-gray-200 px-5 py-3 animate-fade-up">
+    <a href={`${base}/features`} class="block py-2 text-[15px] text-gray-700 hover:text-gray-900 border-b border-gray-200">{t('nav.features')}</a>
+    <a href={`${base}/pricing`} class="block py-2 text-[15px] text-gray-700 hover:text-gray-900 border-b border-gray-200">{t('nav.pricing')}</a>
+    <a href={`${base}/download`} class="block py-2 text-[15px] text-gray-700 hover:text-gray-900 border-b border-gray-200">{t('nav.download')}</a>
+    <div class="py-2"><LocaleSwitcher locale={locale} /></div>
+  </div>
+</nav>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const menu = document.getElementById('mobileMenu');
+  const iconMenu = document.getElementById('iconMenu');
+  const iconClose = document.getElementById('iconClose');
+  toggle?.addEventListener('click', () => {
+    const open = menu?.classList.toggle('hidden') === false;
+    iconMenu?.classList.toggle('hidden', open);
+    iconClose?.classList.toggle('hidden', !open);
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+</script>
